@@ -22,6 +22,8 @@ mongoose.connect(MONGO, { useNewUrlParser: true, useUnifiedTopology: true })
 // --- Import routes ---
 import userRoutes from "./routes/userRoutes.js";
 import courseRoutes from "./routes/courseRoutes.js";
+import authRoutes from "./routes/authRoutes.js";
+app.use("/api/auth", authRoutes);
 
 app.use("/api/users", userRoutes);
 app.use("/api/courses", courseRoutes);
